@@ -26,6 +26,11 @@ footer {
     minmax(var(--gutter), 1fr);
 }
 
+header,
+footer {
+  text-align: center;
+}
+
 nav a::before,
 nav a::after {
   text-align: center;
