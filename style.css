@@ -42,7 +42,6 @@ nav a::after {
   vertical-align: text-bottom;
 }
 
-.filler-left,
-.filler-right {
+.cell {
   border-bottom: 1px solid #e6e8ee;
 }
